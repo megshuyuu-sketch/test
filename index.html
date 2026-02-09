@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loading...</title> <!-- JSで書き換え -->
+  <meta name="description" content=""> <!-- JSで書き換え -->
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header" class="header">
+    <div class="container header-container">
+      <a href="#" class="logo" id="header-logo"></a>
+      <nav class="nav">
+        <ul class="nav-list" id="nav-list"></ul>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="close-menu-btn" id="close-menu-btn">&times;</button>
+    <ul class="mobile-nav-list" id="mobile-nav-list"></ul>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero">
+      <div class="hero-content container">
+        <h1 class="hero-title" id="hero-title"></h1>
+        <p class="hero-subtitle" id="hero-subtitle"></p>
+        <a href="#contact" class="btn btn-primary hero-cta" id="hero-cta"></a>
+      </div>
+      <div class="hero-bg" id="hero-bg"></div>
+    </section>
+
+    <!-- Features -->
+    <section id="intro" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title text-center" id="features-title"></h2>
+        <div class="features-grid" id="features-grid"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-container">
+        <div class="about-image" id="about-image-container">
+          <img src="" alt="About" id="about-image">
+        </div>
+        <div class="about-content">
+          <h2 class="section-title" id="about-title"></h2>
+          <h3 class="about-name" id="about-name"></h3>
+          <div class="about-text" id="about-message"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title text-center" id="services-title"></h2>
+        <div class="services-list" id="services-list"></div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="voice" class="section">
+      <div class="container">
+        <h2 class="section-title text-center" id="voice-title"></h2>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Access -->
+    <section id="access" class="section bg-accent-light">
+      <div class="container">
+        <h2 class="section-title text-center" id="access-title"></h2>
+        <div class="access-container">
+          <div class="access-info">
+            <p id="access-address"><i class="fa-solid fa-location-dot"></i> <span></span></p>
+            <p id="access-station"><i class="fa-solid fa-train"></i> <span></span></p>
+            <p class="tel-number" id="access-tel"><i class="fa-solid fa-phone"></i> <span></span></p>
+            <table class="hours-table" id="access-hours">
+              <!-- Hours rendered here -->
+            </table>
+            <a href="#contact" class="btn btn-primary mt-4" id="access-cta">お電話で予約する</a>
+          </div>
+          <div class="access-map" id="access-map">
+            <!-- Map iframe rendered here -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Stub (Can be linked to form or tel) -->
+    <section id="contact" class="section bg-primary text-white text-center">
+      <div class="container">
+        <h2>ご予約・お問い合わせ</h2>
+        <p class="mt-2">お気軽にお電話ください</p>
+        <a href="#" class="btn btn-white mt-4" id="contact-btn-footer">電話をかける</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p id="footer-copy"></p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
